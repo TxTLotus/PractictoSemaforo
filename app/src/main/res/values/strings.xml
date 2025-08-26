@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Semaforo</string>
+    <string name="btn_hilo">Lanzar Hilo</string>
+</resources>
